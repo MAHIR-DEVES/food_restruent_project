@@ -1,0 +1,260 @@
+/* font-family: "Work Sans", serif; */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Work Sans', serif;
+}
+
+.btn_contaner {
+  text-align: center;
+}
+
+.btn {
+  padding: 21px 32px 21px 32px;
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 23px;
+  letter-spacing: 0%;
+  text-align: center;
+  border-radius: 8px;
+  background: rgb(82, 195, 3);
+  border: none;
+  cursor: pointer;
+}
+
+#hero {
+  background: linear-gradient(
+      0deg,
+      rgb(9, 9, 9) 2.884%,
+      rgba(16, 16, 16, 0) 101.034%
+    ),
+    url('../assets/hero-bg.png');
+  height: 919px;
+  width: 1920px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#hero .hero_content {
+  width: 1023px;
+}
+
+#hero .hero_content .subtitle {
+  opacity: 0.8;
+  color: rgb(255, 255, 255);
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 38px;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+#hero .hero_content .title {
+  color: rgb(255, 255, 255);
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 80px;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+#hero .hero_content .dresciotion {
+  opacity: 0.7;
+  color: rgb(255, 255, 255);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 28px;
+  letter-spacing: 0%;
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.card_box {
+  width: 1320px;
+  margin: 167px auto;
+}
+
+.card_box .title {
+  color: rgb(16, 16, 16);
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 64px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.card_box .subtitle {
+  opacity: 0.6;
+  color: rgb(16, 16, 16);
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 28px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+
+.crid_container {
+  margin-top: 48px;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+}
+.card {
+  max-width: 424px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  justify-content: center;
+  align-items: center;
+}
+
+.card .img_box {
+  width: 424px;
+}
+.card .img_box img {
+  width: 100%;
+}
+
+.card .shpo {
+  padding: 14px 32px 14px 32px;
+  border-radius: 8px;
+
+  background: rgba(82, 195, 3, 0.15);
+}
+
+/* last area */
+.last_area {
+  width: 1320px;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  margin: 0 auto;
+  margin-bottom: 100px;
+}
+.last_box {
+  width: 1320px;
+  height: 371px;
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.L_box > img {
+  width: 560px;
+  height: 371px;
+}
+
+.l_box2 {
+  box-sizing: border-box;
+  background: white;
+  width: 100%;
+  height: 371px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 35px;
+}
+
+.L_hediing {
+  color: rgb(16, 16, 16);
+  font-size: 48px;
+  font-weight: 700;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+.L_dec {
+  font-family: sans-serif;
+  font-size: 24px;
+  font-weight: 500;
+  color: rgb(16, 16, 16);
+}
+.flow_d {
+  width: 100%;
+  text-align: center;
+  transition: 0.3s;
+}
+.flow_d:hover {
+  background: lightgray;
+}
+
+.flow {
+  padding: 30px 10px 30px 10px;
+  font-size: 32px;
+  font-weight: 600;
+  box-sizing: border-box;
+  border-bottom: 1px solid rgba(16, 16, 16, 0.2);
+  border-top: 1px solid rgba(16, 16, 16, 0.2);
+}
+
+.icons {
+  display: flex;
+}
+
+.icon {
+  font-size: 35px;
+  margin: 0 20px;
+  cursor: pointer;
+}
+
+/* footer style */
+.footer::before {
+  position: absolute;
+  content: '';
+  width: 100%;
+  height: 371px;
+  background-image: url('/assets/social-bg.png');
+  opacity: 0.1;
+  z-index: -1;
+}
+
+.foort_itmes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.footer_heding {
+  margin-top: 60px;
+  font-size: 38px;
+  font-weight: 700;
+  color: rgb(16, 16, 16);
+}
+.footer_sec {
+  font-size: 24;
+  font-weight: 500;
+  color: rgb(16, 16, 16);
+  margin-top: 30px;
+}
+
+.flow_2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  height: 50px;
+  width: 100%;
+  border-bottom: 1px solid rgba(16, 16, 16, 0.2);
+  border-top: 1px solid rgba(16, 16, 16, 0.2);
+  margin-top: 30px;
+  transition: 0.3s;
+}
+.flow_2:hover {
+  background: lightgray;
+}
+
+.icons_2 {
+  display: flex;
+  margin-top: 30px;
+}

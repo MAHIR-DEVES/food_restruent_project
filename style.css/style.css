@@ -6,6 +6,30 @@
   box-sizing: border-box;
   font-family: 'Work Sans', serif;
 }
+.logo {
+  height: 100px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgb(1, 17, 2);
+}
+
+.logo {
+  color: white;
+  padding-left: 100px;
+  cursor: pointer;
+}
+.sec_logo {
+  color: orangered;
+}
+nav button,
+.logo_btn {
+  margin-right: 100px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+}
 
 .btn_contaner {
   text-align: center;
@@ -23,6 +47,11 @@
   background: rgb(82, 195, 3);
   border: none;
   cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: green;
 }
 
 #hero {
